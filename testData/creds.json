@@ -1,0 +1,12 @@
+[
+  {
+    "testName": "Admin Login",
+    "username": "Admin",
+    "password": "admin123"
+  },
+  {
+    "testName": "Invalid Login",
+    "username": "foo",
+    "password": "bar"
+  }
+]
